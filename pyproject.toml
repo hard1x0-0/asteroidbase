@@ -1,9 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "aster"
-version = "0.1.0"
-description = "Add your description here"
+name = "asteroidbase"
+version = "1.0.0"
+description = "A terminal-launchable Pygame Asteroids game"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.10"
 dependencies = [
     "pygame==2.6.1",
+]
+
+[project.scripts]
+asteroids = "main:main"
+
+[tool.setuptools]
+py-modules = [
+    "asteroid",
+    "asteroidfield",
+    "circleshape",
+    "constants",
+    "explosion",
+    "logger",
+    "main",
+    "player",
+    "powerup",
+    "shot",
 ]
